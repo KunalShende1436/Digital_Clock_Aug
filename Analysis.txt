@@ -1,0 +1,10 @@
+Purpose & Goals
+Time display
+
+Alarm and snooze
+
+Stopwatch or countdown timer
+
+World clock functionality
+
+Intended usage: home, office, outdoor, mobile, or embedded system
