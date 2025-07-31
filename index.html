@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Clock</title>
+    <script src="index.js"></script>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+
+    body {
+      background-color: #060a1f;
+      font-family: "Open Sans", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      flex-direction: column;
+    
+  background-image: url('https://example.com/image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* existing styles */
+  background-color: #060a1f;
+  font-family: "Open Sans", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  flex-direction: column;
+}
+
+    
+
+    #clock {
+      text-align: center;
+    }
+
+    #clock h2 {
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 1.5rem;
+    }
+
+    #time {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    #time > div {
+      background: #219013;
+      padding: 20px 30px;
+      border-radius: 8px;
+      min-width: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    }
+
+    #time > div span:first-child {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    #time > div span:last-child {
+      margin-top: 5px;
+      font-weight: 300;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+  </style>
+</head>
+<body>
+  <div id="clock">
+    <h2>The time is now</h2>
+    <div id="time">
+      <div>
+        <span id="hour">00</span>
+        <span>Hours</span>
+      </div>
+      <div>
+        <span id="minutes">00</span>
+        <span>Minutes</span>
+      </div>
+      <div>
+        <span id="seconds">00</span>
+        <span>Seconds</span>
+      </div>
+      <div>
+        <span id="ampm">AM</span>
+        <span>AM/PM</span>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
